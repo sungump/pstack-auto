@@ -1,0 +1,11 @@
+{
+  "name": "pstack-auto",
+  "owner": { "name": "zhixiang" },
+  "plugins": [
+    {
+      "name": "pstack",
+      "source": "./pstack",
+      "description": "poteto's pstack (synced daily from cursor/plugins), with every skill model-invocable."
+    }
+  ]
+}
